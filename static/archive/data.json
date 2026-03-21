@@ -1,0 +1,22 @@
+[
+  {
+    "id": "registry-1.docker.io/library/alpine/latest/2026-03-21T03-42-31",
+    "timestamp": "2026-03-21T03:42:31.181136+00:00",
+    "registry": "registry-1.docker.io",
+    "repository": "library/alpine",
+    "tag": "latest",
+    "digest": "sha256-25109184c71bdad752c8312a8623239686a9a2071e8825f20acb8f2198c3f659",
+    "score": 70,
+    "tier": "Bronze",
+    "rules_passed": 16,
+    "rules_total": 23,
+    "cve_critical": 0,
+    "cve_high": 1,
+    "cve_medium": 1,
+    "cve_low": 0,
+    "age_days": 52,
+    "sbom_component_count": null,
+    "scorecard_score": null,
+    "path": "registry-1.docker.io/library_alpine/latest/2026-03-21T03-42-31Z/report.json"
+  }
+]
